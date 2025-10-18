@@ -1,0 +1,7 @@
+@GestionHuacales.Api8_HostAddress = https://localhost:7196
+
+GET {{GestionHuacales.Api8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
